@@ -1,15 +1,12 @@
 #!/opt/homebrew/bin/python3
-#
+# 
 # Eit lite python-script som konverterer ei Kongsberg Leon stevneoppgjør XML-fil til ei kompakt CSV-fil
-# enkle stemner med ein øvelse
-# bruk "importer data frå fil" i Excel og ikkje "Fil->Åpne" for å få æøå rett.
+# Støttar enkle stemner med ein øvelse for Det frivillige skyttervesen (dfs)
+
+# bruk "Data->Get Data->From file (legacy)" i Excel og ikkje "Fil->Åpne" for å få æøå rett.
+#  pass på å endre til "UTF-8" encoding i første skjermbilete. 
 
 import xml.etree.ElementTree as ET
-
-#skyttarlag = dict(10616 = 'Sogndal' ,
-#                    10615 ='Norum' ,
-#                    10613 = 'Leikanger' ,
-#                    10636 = 'Fjordane' )
 
 alle_skyttarlag = {'10616': 'Sogndal' ,
                     '10615': 'Norum' ,
